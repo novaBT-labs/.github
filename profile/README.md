@@ -75,6 +75,8 @@ cd your-project && bhgraph init  # build the graph
 
 **A second brain that stays on your computer.** Write, link and search your notes offline, then let your AI use them over MCP. No account, no subscription, no telemetry.
 
+<a href="https://novabt-labs.github.io/Sedge-/"><img src="./assets/sedge.png" width="100%" alt="Sedge with a document tree on the left, a note open in the middle and its backlinks on the right" /></a>
+
 - Your files are the source of truth. The search index can be deleted and rebuilt at any time
 - Sync through your own S3 or WebDAV storage, or don't sync at all
 - Apps for macOS, Windows and Linux
