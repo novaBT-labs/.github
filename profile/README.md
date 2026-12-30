@@ -91,8 +91,4 @@ cd your-project && bhgraph init  # build the graph
 
 ---
 
-## Standing on open source
-
-Tracewise builds on [Laminar](https://github.com/lmnr-ai/lmnr). Sedge is a fork of [SiYuan](https://github.com/siyuan-note/siyuan). BHGraph is based on CodeGraph by Colby Mchenry. Agent Skills comes from [Meng To's Skills](https://github.com/MengTo/Skills). Thank you to everyone behind them. Each repository has its own license.
-
 <p align="center">Made by <a href="https://github.com/BharanitharanKR">Bharanitharan K R</a></p>
