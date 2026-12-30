@@ -1,6 +1,6 @@
 <img src="./assets/hero.svg" width="100%" alt="novaBT labs: Agent Skills, BHGraph, JevDocs and Sedge feed an AI agent, and Tracewise records every step" />
 
-An AI agent is only as good as what it can see. novaBT labs builds the open-source layer around it: five tools that run on your own machine or server and work with the agents you already use.
+An AI agent is only as good as what it can see. novaBT labs builds the open-source layer around it: five tools that work with the agents and pipelines you already use.
 
 | If you want to | Use |
 | :-- | :-- |
